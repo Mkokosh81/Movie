@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVault | Discover Movies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="header-content">
+    <h1>CineVault<span class="accent">.</span></h1>
+    <p>Your gateway to thousands of movies & TV shows</p>
+
+    <div class="search-wrapper">
+      <div class="search-input-group">
+        <input type="text" id="searchInput" placeholder="Search for titles (e.g. Inception)..." autocomplete="off">
+        <button id="clearBtn" class="clear-btn hidden" aria-label="Clear search">
+          <i class="fas fa-times"></i>
+        </button>
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <ul id="suggestionsList" class="suggestions-list hidden"></ul>
+    </div>
+  </div>
+</header>
+
+<main class="main-container">
+  <div id="messageContainer" class="message hidden"></div>
+
+  <div id="welcomeScreen" class="welcome-screen">
+    <div class="welcome-icon-wrapper">
+      <i class="fas fa-film pulse-icon"></i> </div>
+    <h2>Explore the Universe of Cinema</h2>
+    <p>Use the search bar above to find your favorite movies, actors, or directors.</p>
+    <div class="arrow-pointer">
+      <i class="fas fa-arrow-up"></i>
+    </div>
+  </div>
+
+  <div id="moviesGrid" class="movies-grid"></div>
+</main>
+
+<script src="api.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
